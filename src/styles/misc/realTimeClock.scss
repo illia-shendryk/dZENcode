@@ -1,0 +1,31 @@
+.real-time-clock {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    &__day {
+        display: flex;
+        font-size: 14px;
+        font-weight: 500;
+        color: #333;
+        align-items: center;
+        gap: 5px;
+        font-variant-numeric: tabular-nums;
+    }
+
+    &__date {
+        display: flex;
+        font-size: 14px;
+        font-weight: 500;
+        color: #333;
+        align-items: center;
+        gap: 5px;
+        font-variant-numeric: tabular-nums;
+    }
+
+    &__icon {
+        width: 14px;
+        height: 14px;
+        color: #7cb342;
+    }
+}

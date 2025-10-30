@@ -1,0 +1,19 @@
+.date-formatter {
+    &__container {
+        font-weight: 500;
+        display: flex;
+        flex-direction: column;
+        width: max-content;
+        align-items: center;
+        gap: 3px;
+    }
+
+    &__short {
+        color: #999;
+        font-size: 13px;
+    }
+
+    &__full {
+        color: #555;
+    }
+}

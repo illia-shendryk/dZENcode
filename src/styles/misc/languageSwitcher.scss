@@ -1,0 +1,35 @@
+.language-switcher {
+    display: flex;
+    justify-content: center;
+
+    button {
+        width: 60px;
+        height: 28px;
+        border: 1px solid #ccc;
+        background: #f8f8f8;
+        color: #333;
+        padding: 0;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        transition: all 0.2s ease;
+
+        &:first-child {
+            border-radius: 20px 0 0 20px;
+        }
+
+        &:last-child {
+            border-radius: 0 20px 20px 0;
+        }
+
+        &:hover {
+            background: #e0e0e0;
+        }
+
+        &.active {
+            color: #fff;
+            background: #007bff;
+            border-color: #007bff;
+        }
+    }
+}

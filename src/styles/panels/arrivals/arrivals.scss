@@ -1,0 +1,24 @@
+.arrivals {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  height: 100%;
+
+  &__content {
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    min-height: 0;
+  }
+
+  &__loading {
+    padding: 20px;
+    text-align: center;
+  }
+
+  &__error {
+    padding: 20px;
+    text-align: center;
+    color: red;
+  }
+}

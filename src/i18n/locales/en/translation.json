@@ -1,0 +1,116 @@
+{
+    "loading": "Loading...",
+    "common": {
+        "inventory": "INVENTORY",
+        "cancel": "CANCEL",
+        "create": "CREATE",
+        "delete": "DELETE",
+        "loading": "Loading...",
+        "error": "Error:",
+        "logout": "Logout"
+    },
+    "arrival": {
+        "title": "Arrivals",
+        "create_title": "Create new arrival",
+        "name_label": "Arrival name",
+        "name_placeholder": "Enter name",
+        "products_count": "Products",
+        "no_arrivals": "No arrivals"
+    },
+    "product": {
+        "title": "Products",
+        "name_product": "Name",
+        "create_title": "Create new product",
+        "name_label": "Name",
+        "name_placeholder": "Enter name",
+        "category_label": "Product type",
+        "category_placeholder": "Select product type",
+        "date_label": "Warranty date",
+        "price_label": "Price (UAH)",
+        "price_placeholder": "250,000 ₴",
+        "filter_by_category": "Filter by category"
+    },
+    "delete_modal": {
+        "confirm_product": "Are you sure you want to delete this product?",
+        "confirm_arrival": "Are you sure you want to delete this arrival?",
+        "category": "Category",
+        "count": "Items"
+    },
+    "groups": {
+        "add_product": "Add product",
+        "no_products": "No products in this arrival",
+        "loading_products": "Loading products..."
+    },
+    "categories": {
+        "all": "All categories",
+        "smartphones": "Smartphones and Phones",
+        "tvs": "TVs and Media Systems",
+        "audio": "Audio Equipment",
+        "computers": "Computers and Peripherals",
+        "video": "Video Equipment"
+    },
+    "tabs": {
+        "arrival": "ARRIVALS",
+        "products": "PRODUCTS"
+    },
+    "validation": {
+        "required": "Field is required",
+        "price_positive": "Price must be greater than 0"
+    },
+    "realTimeClock": {
+        "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+        ],
+        "months": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+        ]
+    },
+    "register": {
+        "title": "Registration",
+        "username_placeholder": "Username",
+        "password_placeholder": "Password",
+        "confirm_password_placeholder": "Confirm password",
+        "submit_button": "Create account",
+        "loading": "Loading...",
+        "switch_text": "Already have an account?",
+        "switch_link": "Sign in",
+        "errors": {
+            "passwords_mismatch": "Passwords do not match",
+            "fields_required": "Fill in all fields",
+            "user_exists": "User with this username already exists",
+            "registration_failed": "Registration error. Please try again."
+        },
+        "success": "Registration successful!"
+    },
+    "login": {
+        "title": "Login",
+        "username_placeholder": "Username",
+        "password_placeholder": "Password",
+        "submit_button": "Sign in",
+        "loading": "Loading...",
+        "switch_question": "Don't have an account?",
+        "switch_action": "Sign up",
+        "errors": {
+            "required": "Fill in all fields",
+            "invalid_credentials": "Invalid username or password",
+            "login_failed": "Login error. Please try again."
+        }
+    }
+}

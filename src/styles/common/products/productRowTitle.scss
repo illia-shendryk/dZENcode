@@ -1,0 +1,38 @@
+.product-row-title {
+    display: flex;
+    gap: 10px;
+    overflow: hidden;
+
+    &__indicator {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__image {
+        width: 40px;
+        height: 40px;
+    }
+
+    &__status-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #7cb342;
+        flex-shrink: 0;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        overflow: hidden;
+    }
+
+    &__name {
+        @include text-overflow-ellipsis;
+        font-size: 14px;
+        color: #333;
+    }
+}

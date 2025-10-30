@@ -1,0 +1,7 @@
+.products-table {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+    padding: 5px;
+}

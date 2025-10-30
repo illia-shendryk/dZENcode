@@ -1,0 +1,25 @@
+.loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    padding: 40px 0;
+    color: #999;
+    font-size: 16px;
+    text-align: center;
+    gap: 15px;
+
+    &__svg {
+        width: 40px;
+        height: 40px;
+        animation: rotate 1.2s linear infinite;
+    }
+
+    &__circle {
+        stroke: #999;
+        stroke-linecap: round;
+        animation: dash 1.5s ease-in-out infinite;
+    }
+}

@@ -1,0 +1,30 @@
+.products {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: 100%;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    &__filter {
+        width: 250px;
+
+        select {
+            padding: 8px 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            width: 100%;
+            color: #333;
+            outline: none;
+
+            &:focus {
+                border-color: #007aff;
+            }
+        }
+    }
+}

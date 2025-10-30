@@ -1,0 +1,5 @@
+.product-row-category {
+    @include text-overflow-ellipsis;
+    font-weight: 500;
+    color: #333;
+}

@@ -1,0 +1,34 @@
+.panel-page-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    &__title {
+        font-size: 28px;
+        font-weight: 500;
+        color: #333;
+    }
+
+    &__add-button {
+        width: 45px;
+        height: 45px;
+        background: #7cb342;
+        border-radius: 50%;
+        color: white;
+        cursor: pointer;
+        padding: 14px;
+        transition: background 0.2s;
+        border: none;
+
+        &:hover {
+            background: #689f38;
+        }
+
+    }
+
+    &__icon {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+}

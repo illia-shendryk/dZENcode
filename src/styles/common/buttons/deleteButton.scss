@@ -1,0 +1,25 @@
+.delete-button {
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: transform 0.2s;
+    border: none;
+    padding: 0;
+    background: transparent;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+
+    &__icon {
+        width: 100%;
+        height: 100%;
+        color: #999;
+        transition: color 0.3s;
+    }
+
+    &:hover &__icon {
+        color: #f44336;
+    }
+}

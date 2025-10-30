@@ -1,0 +1,36 @@
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  &__label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    input,
+    select {
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      width: 100%;
+      color: #333;
+      outline: none;
+
+      &:focus {
+        border-color: #007aff;
+      }
+
+      &:disabled {
+        opacity: 0.6;
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+.loading-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Inter', sans-serif;
+
+    &__text {
+        color: white;
+        font-size: 24px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        animation: fadeIn 1s ease-in-out;
+    }
+}

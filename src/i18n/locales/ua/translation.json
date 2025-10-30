@@ -1,0 +1,115 @@
+{
+    "loading": "Завантаження...",
+    "common": {
+        "inventory": "СКЛАД",
+        "cancel": "СКАСУВАТИ",
+        "create": "СТВОРИТИ",
+        "delete": "ВИДАЛИТИ",
+        "error": "Помилка:",
+        "logout": "Вийти"
+    },
+    "arrival": {
+        "title": "Надходження",
+        "create_title": "Створити нове надходження",
+        "name_label": "Назва надходження",
+        "name_placeholder": "Введіть назву",
+        "products_count": "Продуктів",
+        "no_arrivals": "Немає надходжень"
+    },
+    "product": {
+        "title": "Продукти",
+        "name_product": "Назва",
+        "create_title": "Створити новий продукт",
+        "name_label": "Назва",
+        "name_placeholder": "Введіть назву",
+        "category_label": "Тип продукту",
+        "category_placeholder": "Оберіть тип продукту",
+        "date_label": "Дата гарантії",
+        "price_label": "Ціна (UAH)",
+        "price_placeholder": "250 000 ₴",
+        "filter_by_category": "Фільтр за категорією"
+    },
+    "delete_modal": {
+        "confirm_product": "Ви впевнені, що хочете видалити цей продукт?",
+        "confirm_arrival": "Ви впевнені, що хочете видалити це надходження?",
+        "category": "Категорія",
+        "count": "Товарів"
+    },
+    "groups": {
+        "add_product": "Додати продукт",
+        "no_products": "Немає продуктів у цьому надходженні",
+        "loading_products": "Завантаження продуктів..."
+    },
+    "categories": {
+        "all": "Всі категорії",
+        "smartphones": "Смартфони та телефони",
+        "tvs": "Телевізори та медіасистеми",
+        "audio": "Аудіотехніка",
+        "computers": "Комп'ютери та периферія",
+        "video": "Відеотехніка"
+    },
+    "tabs": {
+        "arrival": "НАДХОДЖЕННЯ",
+        "products": "ПРОДУКТИ"
+    },
+    "validation": {
+        "required": "Поле обов'язкове для заповнення",
+        "price_positive": "Ціна повинна бути більшою за 0"
+    },
+    "realTimeClock": {
+        "days": [
+            "Неділя",
+            "Понеділок",
+            "Вівторок",
+            "Середа",
+            "Четвер",
+            "П'ятниця",
+            "Субота"
+        ],
+        "months": [
+            "Січ",
+            "Лют",
+            "Бер",
+            "Кві",
+            "Тра",
+            "Чер",
+            "Лип",
+            "Сер",
+            "Вер",
+            "Жов",
+            "Лис",
+            "Гру"
+        ]
+    },
+    "register": {
+        "title": "Реєстрація",
+        "username_placeholder": "Логін",
+        "password_placeholder": "Пароль",
+        "confirm_password_placeholder": "Підтвердіть пароль",
+        "submit_button": "Створити акаунт",
+        "loading": "Завантаження...",
+        "switch_text": "Вже є акаунт?",
+        "switch_link": "Увійти",
+        "errors": {
+            "passwords_mismatch": "Паролі не співпадають",
+            "fields_required": "Заповніть всі поля",
+            "user_exists": "Користувач з таким іменем вже існує",
+            "registration_failed": "Помилка реєстрації. Спробуйте знову."
+        },
+        "success": "Реєстрація успішна!"
+    },
+    "login": {
+        "title": "Вхід в систему",
+        "username_placeholder": "Логін",
+        "password_placeholder": "Пароль",
+        "submit_button": "Увійти",
+        "loading": "Завантаження...",
+        "switch_question": "Немає акаунта?",
+        "switch_action": "Зареєструватися",
+        "errors": {
+            "required": "Заповніть всі поля",
+            "invalid_credentials": "Невірний логін або пароль",
+            "login_failed": "Помилка входу. Спробуйте знову."
+        }
+    }
+}

@@ -1,0 +1,29 @@
+.footer-buttons {
+    display: flex;
+    gap: 15px;
+
+    &__button {
+        &:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        &--cancel {
+            @include footer-buttons__button;
+            color: #f44336;
+
+            &:hover:not(:disabled) {
+                background: #fff5f5;
+            }
+        }
+
+        &--confirm {
+            @include footer-buttons__button;
+            color: #7cb342;
+
+            &:hover:not(:disabled) {
+                background: #f8fdf3;
+            }
+        }
+    }
+}

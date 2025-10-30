@@ -1,0 +1,32 @@
+.auth-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f8;
+
+    &__card {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 320px;
+        padding: 30px;
+        border-radius: 16px;
+        background: white;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        text-align: center;
+
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
+
+    &__title {
+        font-size: 24px;
+        font-weight: bold;
+    }
+}

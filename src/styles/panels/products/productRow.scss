@@ -1,0 +1,18 @@
+.product-row {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: box-shadow 0.3s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+    @include all-direct-divs-full-width;
+
+    &__arrival {
+        @include text-overflow-ellipsis;
+        font-weight: 500;
+        color: #333;
+    }
+}

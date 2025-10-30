@@ -1,0 +1,5 @@
+.arrivals-title {
+    @include text-overflow-ellipsis;
+    color: #555;
+    font-weight: 500;
+}

@@ -1,0 +1,50 @@
+.user-profile {
+    display: flex;
+    position: relative;
+    justify-content: center;
+
+    &__avatar {
+        position: relative;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: #f5f5f5;
+    }
+
+    &__avatar-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    &__settings-button {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 32px;
+        height: 32px;
+        background: white;
+        border-radius: 50%;
+        padding: 6px;
+        cursor: pointer;
+        border: none;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        z-index: 10;
+        transition: box-shadow 0.3s;
+
+        &:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+        }
+    }
+
+    &__settings-icon {
+        width: 100%;
+        height: 100%;
+        color: gray;
+    }
+
+    &__file-input {
+        display: none;
+    }
+}

@@ -1,0 +1,23 @@
+@mixin text-overflow-ellipsis {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+@mixin footer-buttons__button {
+    padding: 12px 24px;
+    background: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@mixin all-direct-divs-full-width {
+    &>div {
+        width: 100%;
+    }
+}

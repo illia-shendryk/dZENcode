@@ -1,0 +1,86 @@
+.groups {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 3;
+    background: white;
+    padding: 1px;
+    position: relative;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    max-height: 100%;
+    height: max-content;
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 30px 30px 0 30px;
+        flex-shrink: 0;
+    }
+
+    &__header-content {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        overflow: hidden;
+    }
+
+    &__title {
+        @include text-overflow-ellipsis;
+        font-size: 22px;
+        font-weight: 500;
+        color: #333;
+    }
+
+    &__add-button {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        width: max-content;
+        cursor: pointer;
+        border: none;
+        background: transparent;
+        padding: 0;
+
+        &:hover {
+            .groups__add-button-text {
+                color: #689f38;
+            }
+
+            .groups__add-button-icon {
+                background: #689f38;
+            }
+        }
+    }
+
+    &__add-button-icon {
+        width: 20px;
+        height: 20px;
+        padding: 4px 0px;
+        background: #7cb342;
+        border-radius: 50%;
+        display: flex;
+        transition: background 0.3s;
+    }
+
+    &__add-button-svg {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    &__add-button-text {
+        color: #7cb342;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    &__products-list {
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+        flex: 1;
+    }
+}
